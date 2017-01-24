@@ -5,9 +5,7 @@ web based
 
 courses,  dropboxes for assigments
 
--examine submissions to make sure that format is correct (right file type, right number of files, pass some automated )
--examine submissions for similarity to other submissions and........... 
-   -refuse to accept
-   -tell the user that there is a similar submission that might be flagged for academic misconduct... let user decide
+This web service will act as a submission management site for CIS assignments.  It will be configurable by instructors to allow for precise submission requirements for each assignment (type of files, how many files, etc).   It will keep versions of submitted assignments (likely using git as the back end?).  It will keep a persistent repository of submissions across semesters.  It will manage authentication and authorization using LDAP as the database of users.   It will run integrity checks on submissions including file counts, file types and a similarity checker to assess the uniqueness of each submission.  If a file is submitted that is too similar to an existing submission, the web service refuses to accept the submission.
+
 
  Laravel- php framework
