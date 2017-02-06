@@ -23,3 +23,6 @@ If your name isn't on this list, or is on but in the wrong place, please edit th
 ## Laravel Development and core functionality
 
 ##### Leads:  David B   and  Taha A
+
+* Vanessa (authentication)
+* Jacky (dev)
