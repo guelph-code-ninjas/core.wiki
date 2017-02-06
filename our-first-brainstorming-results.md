@@ -60,7 +60,8 @@ Ideas were generally formulated from thinking about how we can make a web interf
 * Set limits on the similarity checker
 * Student-chosen submission version
    * Defaults to latest version submitted
-# Admin:
+
+# Admin
 * Define accepted files
 * Create/remove(archive?) course
 * Remove students (dropped out)
