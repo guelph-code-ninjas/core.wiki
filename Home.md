@@ -1,5 +1,10 @@
 Welcome to the main wiki for the guelph virtual TA project
 
+[[teams|development teams and task areas]]
+[[brainstorming| our first brainstorming results]]
+
+
+
 submission service for CS assignments
 web based
 
