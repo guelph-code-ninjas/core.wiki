@@ -8,9 +8,10 @@ Open Source option
   * What does it do?
   * How can we interact with it?
   * How long does it take?
-File type – source vs binary – sanity checks
-What to compare against
-  * Current course
+
+* File type – source vs binary – sanity checks
+* What to compare against
+ * * Current course
   * Past offerings
   * Other courses
 Who submitted it
