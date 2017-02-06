@@ -8,7 +8,7 @@ If your name isn't on this list, or is on but in the wrong place, please edit th
 
 ## User Interface and User Interaction
 
-##### Leads:   Jason T
+##### Lead:   Jason T
 
 
 ## Similarity Checking
