@@ -1,0 +1,8 @@
+## Put your name and your goals and your skills on this page please.  
+
+Don't change anyone elses.
+
+### Judi
+
+* being bossy
+* having ideas that are too big to actually finish
