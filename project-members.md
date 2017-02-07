@@ -16,7 +16,9 @@ Don't change anyone elses.
 
 ### Dema
 * knowledge in HTML/CSS, would like to expand on it. 
-* 
+* Interested in Laravel Development 
+
+
 
 ### Devon
 * know basics of HTML, CSS, Javascript
