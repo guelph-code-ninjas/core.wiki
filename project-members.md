@@ -15,5 +15,5 @@ Don't change anyone elses.
 
 
 ### Dema
-* knowledge in HTML/CSS
+* knowledge in HTML/CSS, would like to expand on it. 
 * 
