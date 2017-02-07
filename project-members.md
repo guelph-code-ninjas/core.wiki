@@ -17,3 +17,7 @@ Don't change anyone elses.
 ### Dema
 * knowledge in HTML/CSS, would like to expand on it. 
 * 
+
+### Devon
+* know basics of HTML, CSS, Javascript
+* want to learn backend, interested in similarity checker
