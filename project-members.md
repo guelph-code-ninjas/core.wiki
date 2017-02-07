@@ -15,4 +15,5 @@ Don't change anyone elses.
 
 
 ### Dema
-* putting something soon!
+* knowledge in HTML/CSS
+* 
