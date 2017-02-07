@@ -2,6 +2,7 @@ Welcome to the main wiki for Guelph Code Ninjas- 2017
 
 * [[teams|development teams and task areas]]
 * [[brainstorming| our first brainstorming results]]
+* [[project members]]
 
 
 The first development project for code ninjas is a web-based submission service for computer science assignments.
