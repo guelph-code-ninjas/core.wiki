@@ -32,3 +32,7 @@ Don't change anyone elses.
 ### Ryan S
 * Worked with a variety of different programming languages, able to learn new ones (to me) easily (ie java script)
 * Interested in similarity checker and the coding, not so much the visual design
+
+### Kevin G
+* Strong knowledge of HTML, CSS, JS and similar web frameworks (Rails, Django specifically)
+* Interested in backend - specifically DB/data models - more than frontend
