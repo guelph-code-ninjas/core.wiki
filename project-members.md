@@ -23,3 +23,8 @@ Don't change anyone elses.
 ### Devon
 * know basics of HTML, CSS, Javascript
 * want to learn backend, interested in similarity checker
+
+
+### Aseel
+* working knowledge of HTML and CSS.
+* interested in security and data integrity.
