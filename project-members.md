@@ -28,3 +28,7 @@ Don't change anyone elses.
 ### Aseel
 * working knowledge of HTML and CSS.
 * interested in security and data integrity.
+
+### Ryan S
+* Worked with a variety of different programming languages, able to learn new ones (to me) easily (ie java script)
+* Interested in similarity checker and the coding, not so much the design
