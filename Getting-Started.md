@@ -21,3 +21,18 @@ This section will indicate key concepts and file structure for getting started w
 
 * Resources/lang
     * Contains a folder for each language the application supports. Application strings should be stored and referenced from the `trans` function (ie. `trans('navigation.logout')` in a template means to look for `navigation.php`. These files are just arrays with the id as the key and the string as the value.). 
+
+2. Additional Notes
+-------------------
+
+* To use the log in functionality you must set up a local database on your system:
+```
+cd ~/Code/Laravel
+php artisan migrate
+```
+
+* To register an account go to http://homestead.app/register and make an account (you will need this information to log in after).
+
+* To load a course page you must give the course id (currently the id is ambiguous) in the url (ie. http://homestead.app/course/1).
+
+* To load an assignment page you must give the course id and the assignment id(currently the id is ambiguous) in the url (ie. http://homestead.app/course/1/assignment/2).
