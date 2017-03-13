@@ -26,6 +26,10 @@
 - Course ID
 - Save
 
+### Course Settings Page
+- Add student or list of students
+- Description
+
 ### Assignment Creation Page
 - List expected file types
 - Similarity acceptance threshold
