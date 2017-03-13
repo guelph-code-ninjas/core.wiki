@@ -25,6 +25,7 @@
 - Course name
 - Course ID
 - Save
+
 ### Assignment Creation Page
 - List expected file types
 - Similarity acceptance threshold
