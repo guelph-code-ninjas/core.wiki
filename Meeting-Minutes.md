@@ -1,6 +1,7 @@
 # Minutes
 
 1. Monday, March 13, 2017
+
 * Goal setting
 * Requirements document
 * Run through the issues page
