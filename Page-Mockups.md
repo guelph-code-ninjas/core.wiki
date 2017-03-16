@@ -35,6 +35,7 @@
 - Similarity acceptance threshold
 - files structure (ie. bin/ src/mine.c src/mine.h etc.)
 - Repository type (git, svn)
+- Due Date
 
 ### Assignment Settings Page
 - Edit assignment settings (file types, threshold, file structure, repository type)
