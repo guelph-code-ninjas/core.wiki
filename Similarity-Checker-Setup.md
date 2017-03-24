@@ -67,7 +67,7 @@ $ curl -X POST -d @postdata.json http://localhost:4910/check --header "Content-T
 
 ### Results Retrieval
 
-Use the `assignmentId` specified above and the student's `studentId` (the student's submission directory name under `directory` above) for in place of `33` and `jdoe05` below, respectively:
+Use the `assignmentId` specified above and the student's `studentId` (the student's submission directory name under `directory` above) in place of `33` and `jdoe05` below, respectively:
 
 ```
 $ curl http://localhost:4910/assignments/33/students/jdoe05
@@ -89,7 +89,7 @@ Notes:
 * The results will not necessarily be available instantly, especially if there are plenty of submissions.
 * The above example has been formatted - in the command line, the response will be one line.
 
-## Checking the database
+## Checking the Database
 
 ```
 $ mysql
