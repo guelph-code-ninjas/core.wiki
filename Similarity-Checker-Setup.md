@@ -40,55 +40,6 @@ This will run the service in the background with no output using the provided da
 
 To stop the service with the service running in the background, type `fg` to bring the process to the foreground and then `CTRL+C`, or run `ps aux | grep similarity-api` and `kill <PID>` where `PID` is the id of the `java` process running the service.
 
-## Command-line Usage
-
-### Simulating a Submission Check
-
-Create `postdata.json` for testing via the command line:
-
-```
-$ cat > postdata.json << EOF
-{
-    "assignmentId": 33,
-    "threshold": 50,
-    "directory": "submissions/CS110_W17/A1",
-    "language": "c"
-}
-EOF
-```
-
-The above will check all current submissions for CS110_W17 A1 and record the pairs that are at least 50% similar.
-
-Run the similarity check:
-
-```
-$ curl -X POST -d @postdata.json http://localhost:4910/check --header "Content-Type:application/json"
-```
-
-### Results Retrieval
-
-Use the `assignmentId` specified above and the student's `studentId` (the student's submission directory name under `directory` above) in place of `33` and `jdoe05` below, respectively:
-
-```
-$ curl http://localhost:4910/assignments/33/students/jdoe05
-[
-    {
-        "assignmentId":33,
-        "jPlagResult":55.76923,
-        "studentB":"jsmith12",
-        "studentA":"jdoe05",
-        "id":1
-    }
-]
-```
-
-Notes:
-
-* This will be a JSON array of results.
-* It will return all results where the `assignmentId` matches and the student matches `studentA` or `studentB`.
-* The results will not necessarily be available instantly, especially if there are plenty of submissions.
-* The above example has been formatted - in the command line, the response will be one line.
-
 ## Checking the Database
 
 ```
@@ -106,3 +57,7 @@ mysql> select * from submissions;
 +-----------+-----------+---------------+--------------+----+
 1 row in set (0.00 sec)
 ```
+
+## API Documentation
+
+https://ipavl.github.io/similarity-api/
