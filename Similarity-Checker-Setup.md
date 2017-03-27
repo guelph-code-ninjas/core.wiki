@@ -12,7 +12,7 @@ $ sudo apt-get update && sudo apt-get install default-jre
 
 ```
 $ wget -O jplag.jar https://github.com/jplag/jplag/releases/download/v2.11.8-SNAPSHOT/jplag-2.11.8-SNAPSHOT-jar-with-dependencies.jar
-$ wget -O similarity-api.jar https://github.com/ipavl/similarity-api/releases/download/20170323/similarity-assembly-0.0.1-SNAPSHOT.jar
+$ wget -O similarity-api.jar https://github.com/ipavl/similarity-api/releases/download/20170326/similarity-assembly-0.0.1-SNAPSHOT.jar
 ```
 
 ## Create the Database
