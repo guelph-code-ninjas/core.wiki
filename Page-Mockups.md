@@ -34,7 +34,6 @@
 - List expected file types
 - Similarity acceptance threshold
 - files structure (ie. bin/ src/mine.c src/mine.h etc.)
-- Repository type (git, svn)
 - Due Date
 
 ### Assignment Settings Page
