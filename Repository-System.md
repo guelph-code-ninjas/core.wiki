@@ -110,10 +110,18 @@ What ended up happening is that git updates the value of HEAD and stores all the
 To fix this we can do the suggested command, which will then update files in the working directory.
 `git reset HEAD --hard`
 
+So to maintain a valid working directory for the user it is important to reset the working directory after each push.
+This is currently accomplished with a modified version of this script:
+
+https://gist.github.com/dchest/243747
+
 - - -
 
 
-
-
-
 Currently the system is in it's infancy and provides hooks for similarity checking.
+
+## Todo
+
+Improvements need to made to the system. Some suggestions are outlined in the following issue.
+
+https://github.com/guelph-code-ninjas/core/issues/56
