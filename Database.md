@@ -68,6 +68,9 @@ In the future, It would be nice to create a plugin/module system so that an inst
 +---------------+------------------+------+-----+---------+----------------+
 </pre>
 A submissions refers to a student's individual work for an assignment.
+Each submission is linked to an assignment and a user.
+It is safe to assume that the user has the roll of a student for the assignment attached to the course.
+The column `repository_id` should only be used if the connected assignment has `requiresRepository` set to true.
 
 <pre>
 +-------------+------------------+------+-----+---------+----------------+
@@ -84,4 +87,6 @@ A submissions refers to a student's individual work for an assignment.
 </pre>
 At the start the goal was to have 3 different repository types: `AssignmentRepository`, `GroupRepository`, and `IndividualRepository`. 
 Assignment repositories would be used for individual assignments compared to a group repository that should allow students to work together on a project.
-Currently we only have the `AssignmentRepository` finished
+Currently we only have the `AssignmentRepository` finished.
+
+In the future we should rename this table to AssignmentRepository since the underlying model `Repository` in laravel is starting to get coupled with courses. This means that we would have three database tables and three different classes in laravel.
