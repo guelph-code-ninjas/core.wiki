@@ -1,6 +1,6 @@
 # Database Layout
 
-##Courses
+## Courses
 <pre>
 +------------+------------------+------+-----+---------+----------------+
 | Field      | Type             | Null | Key | Default | Extra          |
@@ -82,3 +82,6 @@ A submissions refers to a student's individual work for an assignment.
 | updated_at  | timestamp        | YES  |     | NULL    |                |
 +-------------+------------------+------+-----+---------+----------------+
 </pre>
+At the start the goal was to have 3 different repository types: `AssignmentRepository`, `GroupRepository`, and `IndividualRepository`. 
+Assignment repositories would be used for individual assignments compared to a group repository that should allow students to work together on a project.
+Currently we only have the `AssignmentRepository` finished
