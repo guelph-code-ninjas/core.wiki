@@ -1,5 +1,3 @@
-# File Validation Service
-
 **Download:** https://github.com/Taha5582/VirtualSubmissionAgent/blob/master/fileValidator.php
 
 ## Setup
